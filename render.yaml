@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ppe-detection-api
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MODEL_PATH
+        value: models/production/best.pt
+      - key: PYTHON_VERSION
+        value: 3.9.0

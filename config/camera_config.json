@@ -1,0 +1,27 @@
+{
+  "cameras": [
+    {
+      "id": "cam_test_webcam",
+      "name": "Test Webcam",
+      "location": "Development Setup",
+      "rtsp_url": "0",
+      "enabled": true,
+      "detection_zones": [],
+      "alert_settings": {
+        "enabled": true,
+        "alert_on_severity": ["CRITICAL"],
+        "cooldown_seconds": 10
+      },
+      "recording": {
+        "enabled": false
+      }
+    }
+  ],
+  "system_settings": {
+    "max_concurrent_streams": 4,
+    "reconnect_attempts": 5,
+    "reconnect_delay_seconds": 10,
+    "frame_buffer_size": 30,
+    "output_base_dir": "../outputs/surveillance"
+  }
+}

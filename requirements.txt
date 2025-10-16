@@ -1,0 +1,23 @@
+#core
+ultralytics
+opencv-python
+numpy
+pillow
+torch
+torchvision
+
+#API Dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+aiofiles
+
+# Video processing
+imageio
+imageio-ffmpeg
+tqdm
+pandas
+
+streamlit
+opencv-python-headless

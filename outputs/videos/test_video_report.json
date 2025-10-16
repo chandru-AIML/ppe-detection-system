@@ -1,0 +1,1042 @@
+{
+  "video_info": {
+    "path": "C:\\Users\\ANJUGAM\\PycharmProjects\\ppe-detection-system\\data\\test_videos\\test_video.mp4",
+    "filename": "test_video.mp4",
+    "fps": 29,
+    "total_frames": 448,
+    "duration_seconds": 15.448275862068966
+  },
+  "processing_info": {
+    "processed_at": "2025-10-16T07:53:16.859575",
+    "processing_time_seconds": 54.44898581504822,
+    "average_fps": 8.227885116570619,
+    "frames_processed": 448
+  },
+  "violations": {
+    "total_violations": 21,
+    "violations_by_severity": {
+      "LOW": 0,
+      "MEDIUM": 6,
+      "HIGH": 0,
+      "CRITICAL": 15
+    },
+    "total_violation_duration": 2.241379310344831,
+    "details": [
+      {
+        "start_frame": 91,
+        "start_time": 3.1379310344827585,
+        "frames": [
+          {
+            "frame": 91,
+            "timestamp": 3.1379310344827585,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 92,
+            "timestamp": 3.1724137931034484,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 93,
+            "timestamp": 3.206896551724138,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 94,
+            "timestamp": 3.2413793103448274,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 95,
+            "timestamp": 3.2758620689655173,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 96,
+            "timestamp": 3.310344827586207,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 97,
+            "timestamp": 3.3448275862068964,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 98,
+            "timestamp": 3.3793103448275863,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 99,
+        "end_time": 3.413793103448276,
+        "duration": 0.27586206896551735
+      },
+      {
+        "start_frame": 100,
+        "start_time": 3.4482758620689653,
+        "frames": [
+          {
+            "frame": 100,
+            "timestamp": 3.4482758620689653,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 101,
+            "timestamp": 3.4827586206896552,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 102,
+            "timestamp": 3.5172413793103448,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 103,
+            "timestamp": 3.5517241379310347,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 104,
+        "end_time": 3.586206896551724,
+        "duration": 0.1379310344827589
+      },
+      {
+        "start_frame": 105,
+        "start_time": 3.6206896551724137,
+        "frames": [
+          {
+            "frame": 105,
+            "timestamp": 3.6206896551724137,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 106,
+            "timestamp": 3.6551724137931036,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 107,
+            "timestamp": 3.689655172413793,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 108,
+            "timestamp": 3.7241379310344827,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 109,
+            "timestamp": 3.7586206896551726,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 110,
+            "timestamp": 3.793103448275862,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 111,
+            "timestamp": 3.8275862068965516,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 112,
+            "timestamp": 3.8620689655172415,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 113,
+        "end_time": 3.896551724137931,
+        "duration": 0.27586206896551735
+      },
+      {
+        "start_frame": 115,
+        "start_time": 3.9655172413793105,
+        "frames": [
+          {
+            "frame": 115,
+            "timestamp": 3.9655172413793105,
+            "time_formatted": "0:00:03",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 116,
+            "timestamp": 4.0,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 117,
+            "timestamp": 4.0344827586206895,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 118,
+            "timestamp": 4.068965517241379,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 119,
+            "timestamp": 4.103448275862069,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 120,
+            "timestamp": 4.137931034482759,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 121,
+            "timestamp": 4.172413793103448,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 122,
+        "end_time": 4.206896551724138,
+        "duration": 0.2413793103448274
+      },
+      {
+        "start_frame": 124,
+        "start_time": 4.275862068965517,
+        "frames": [
+          {
+            "frame": 124,
+            "timestamp": 4.275862068965517,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          }
+        ],
+        "end_frame": 125,
+        "end_time": 4.310344827586207,
+        "duration": 0.03448275862069039
+      },
+      {
+        "start_frame": 130,
+        "start_time": 4.482758620689655,
+        "frames": [
+          {
+            "frame": 130,
+            "timestamp": 4.482758620689655,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 131,
+            "timestamp": 4.517241379310345,
+            "time_formatted": "0:00:04",
+            "persons": 2,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 132,
+            "timestamp": 4.551724137931035,
+            "time_formatted": "0:00:04",
+            "persons": 2,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 133,
+            "timestamp": 4.586206896551724,
+            "time_formatted": "0:00:04",
+            "persons": 2,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 134,
+        "end_time": 4.620689655172414,
+        "duration": 0.1379310344827589
+      },
+      {
+        "start_frame": 136,
+        "start_time": 4.689655172413793,
+        "frames": [
+          {
+            "frame": 136,
+            "timestamp": 4.689655172413793,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          },
+          {
+            "frame": 137,
+            "timestamp": 4.724137931034483,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 138,
+        "end_time": 4.758620689655173,
+        "duration": 0.06896551724137989
+      },
+      {
+        "start_frame": 141,
+        "start_time": 4.862068965517241,
+        "frames": [
+          {
+            "frame": 141,
+            "timestamp": 4.862068965517241,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          },
+          {
+            "frame": 142,
+            "timestamp": 4.896551724137931,
+            "time_formatted": "0:00:04",
+            "persons": 2,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 143,
+            "timestamp": 4.931034482758621,
+            "time_formatted": "0:00:04",
+            "persons": 2,
+            "helmets": 1,
+            "vests": 2,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 144,
+            "timestamp": 4.9655172413793105,
+            "time_formatted": "0:00:04",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 145,
+            "timestamp": 5.0,
+            "time_formatted": "0:00:05",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 146,
+        "end_time": 5.0344827586206895,
+        "duration": 0.1724137931034484
+      },
+      {
+        "start_frame": 158,
+        "start_time": 5.448275862068965,
+        "frames": [
+          {
+            "frame": 158,
+            "timestamp": 5.448275862068965,
+            "time_formatted": "0:00:05",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 159,
+        "end_time": 5.482758620689655,
+        "duration": 0.0344827586206895
+      },
+      {
+        "start_frame": 163,
+        "start_time": 5.620689655172414,
+        "frames": [
+          {
+            "frame": 163,
+            "timestamp": 5.620689655172414,
+            "time_formatted": "0:00:05",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          },
+          {
+            "frame": 164,
+            "timestamp": 5.655172413793103,
+            "time_formatted": "0:00:05",
+            "persons": 2,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 165,
+            "timestamp": 5.689655172413793,
+            "time_formatted": "0:00:05",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 166,
+        "end_time": 5.724137931034483,
+        "duration": 0.1034482758620694
+      },
+      {
+        "start_frame": 173,
+        "start_time": 5.9655172413793105,
+        "frames": [
+          {
+            "frame": 173,
+            "timestamp": 5.9655172413793105,
+            "time_formatted": "0:00:05",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 174,
+        "end_time": 6.0,
+        "duration": 0.0344827586206895
+      },
+      {
+        "start_frame": 176,
+        "start_time": 6.068965517241379,
+        "frames": [
+          {
+            "frame": 176,
+            "timestamp": 6.068965517241379,
+            "time_formatted": "0:00:06",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 177,
+            "timestamp": 6.103448275862069,
+            "time_formatted": "0:00:06",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 178,
+        "end_time": 6.137931034482759,
+        "duration": 0.06896551724137989
+      },
+      {
+        "start_frame": 180,
+        "start_time": 6.206896551724138,
+        "frames": [
+          {
+            "frame": 180,
+            "timestamp": 6.206896551724138,
+            "time_formatted": "0:00:06",
+            "persons": 2,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 181,
+            "timestamp": 6.241379310344827,
+            "time_formatted": "0:00:06",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 182,
+            "timestamp": 6.275862068965517,
+            "time_formatted": "0:00:06",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 183,
+        "end_time": 6.310344827586207,
+        "duration": 0.1034482758620694
+      },
+      {
+        "start_frame": 209,
+        "start_time": 7.206896551724138,
+        "frames": [
+          {
+            "frame": 209,
+            "timestamp": 7.206896551724138,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          },
+          {
+            "frame": 210,
+            "timestamp": 7.241379310344827,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          }
+        ],
+        "end_frame": 211,
+        "end_time": 7.275862068965517,
+        "duration": 0.068965517241379
+      },
+      {
+        "start_frame": 213,
+        "start_time": 7.344827586206897,
+        "frames": [
+          {
+            "frame": 213,
+            "timestamp": 7.344827586206897,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          },
+          {
+            "frame": 214,
+            "timestamp": 7.379310344827586,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 1,
+            "vests": 0,
+            "missing_ppe": [
+              "vest"
+            ],
+            "severity": "MEDIUM"
+          }
+        ],
+        "end_frame": 215,
+        "end_time": 7.413793103448276,
+        "duration": 0.068965517241379
+      },
+      {
+        "start_frame": 223,
+        "start_time": 7.689655172413793,
+        "frames": [
+          {
+            "frame": 223,
+            "timestamp": 7.689655172413793,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 224,
+        "end_time": 7.724137931034483,
+        "duration": 0.03448275862069039
+      },
+      {
+        "start_frame": 225,
+        "start_time": 7.758620689655173,
+        "frames": [
+          {
+            "frame": 225,
+            "timestamp": 7.758620689655173,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 226,
+        "end_time": 7.793103448275862,
+        "duration": 0.0344827586206895
+      },
+      {
+        "start_frame": 229,
+        "start_time": 7.896551724137931,
+        "frames": [
+          {
+            "frame": 229,
+            "timestamp": 7.896551724137931,
+            "time_formatted": "0:00:07",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 230,
+        "end_time": 7.931034482758621,
+        "duration": 0.03448275862069039
+      },
+      {
+        "start_frame": 232,
+        "start_time": 8.0,
+        "frames": [
+          {
+            "frame": 232,
+            "timestamp": 8.0,
+            "time_formatted": "0:00:08",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 233,
+        "end_time": 8.03448275862069,
+        "duration": 0.03448275862069039
+      },
+      {
+        "start_frame": 271,
+        "start_time": 9.344827586206897,
+        "frames": [
+          {
+            "frame": 271,
+            "timestamp": 9.344827586206897,
+            "time_formatted": "0:00:09",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 272,
+        "end_time": 9.379310344827585,
+        "duration": 0.034482758620688614
+      },
+      {
+        "start_frame": 333,
+        "start_time": 11.482758620689655,
+        "frames": [
+          {
+            "frame": 333,
+            "timestamp": 11.482758620689655,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 334,
+            "timestamp": 11.517241379310345,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 335,
+            "timestamp": 11.551724137931034,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 336,
+            "timestamp": 11.586206896551724,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 1,
+            "missing_ppe": [
+              "helmet"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 337,
+            "timestamp": 11.620689655172415,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 338,
+            "timestamp": 11.655172413793103,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          },
+          {
+            "frame": 339,
+            "timestamp": 11.689655172413794,
+            "time_formatted": "0:00:11",
+            "persons": 1,
+            "helmets": 0,
+            "vests": 0,
+            "missing_ppe": [
+              "helmet",
+              "vest"
+            ],
+            "severity": "CRITICAL"
+          }
+        ],
+        "end_frame": 340,
+        "end_time": 11.724137931034482,
+        "duration": 0.2413793103448274
+      }
+    ]
+  },
+  "compliance_summary": {
+    "compliant_percentage": 85.49107142857143,
+    "violation_frames": 65
+  }
+}
